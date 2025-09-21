@@ -1,0 +1,379 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar
+{
+   display: flex;
+   align-items: center;
+   background-color: rgb(38, 37, 39);
+   padding: 0px 20px;
+}
+
+.icon
+{
+   height: 40px;
+   margin-right: 19px;
+}
+.navbar ul 
+{
+   display: flex;
+   margin: 0;
+   padding: 0;
+   list-style-type: none;
+   overflow: hidden;
+}
+
+.navbar ul li 
+{
+   margin: 0px;
+}
+
+.navbar ul li a
+{
+   font-size: small;
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+   margin: 0px;
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 14px 24px;
+   text-decoration: none;
+}
+
+.navbar ul li a:hover
+{
+   background-color: rgb(70, 68, 73);
+}
+
+.about-us
+{
+   position: relative;
+   width: 100%;
+}
+
+.img
+{
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   background-position: horizontal;
+}
+
+.Chandni-Chronicles
+{
+   text-align: center;
+   color:rgb(45, 8, 65);
+   font-family: Arial, Helvetica, sans-serif;
+   font-size:xx-large;
+   position:absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,50%);
+}
+
+.products-explore
+{
+   position: relative;
+   width: 100%;
+   opacity: 0.8;
+}
+
+.explore-page
+{
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   background-position: horizontal;
+}
+
+.products
+{
+   text-align: center;
+   color: black;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size:xx-large;
+   position:absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,50%);
+}
+
+.click-button
+    {
+        color:rgb(215, 211, 219);
+        background-color: rgb(61, 43, 63);
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 7px;
+    }
+   
+.click-button:hover
+    {
+    background-color: rgb(52, 50, 50);
+    color:azure;
+    transform: scale(1)
+    }
+
+    .PRODUCTS
+{
+text-align: center;
+}
+
+.GRID
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+  
+}
+
+.Table-1
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.product1
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.Potion
+{
+   background-color: rgb(80, 25, 125);
+   color: white;
+}
+
+.Table-2
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.product
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.Table-3
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.product6
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.Table-4
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.product2
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.Table-5
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.product7
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.Table-6
+{
+  background-color: white;
+  border-radius: 7px solid rgb(41, 40, 40);
+  box-sizing: border-box;
+  width: auto; 
+  padding: 20px;
+  margin: 0 ;
+  border-collapse: collapse;
+}
+
+.prodcuts
+{
+   width: 100%;
+   height: auto;
+   border-radius: 6px;
+   object-fit:cover;
+   max-height:400px;
+}
+
+.contact-box
+{
+    background: seashell;
+    padding:19px;
+    text-align:center;
+    width:500px;
+    margin: 40px auto;
+    border: 1px solid rgb(102, 93, 87);
+    border-radius: 10px;
+}
+
+.socials
+{
+   margin-top: auto;
+   text-align: center;
+}
+
+.socials a
+{
+   display: inline-block;
+   margin: 0px 15px;
+}
+
+.socials a img
+{
+   height: 40px;
+   margin-right: 19px;
+}
+.chat-popup {
+  display: none;
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 0 0 10px #aaa;
+  border-radius: 10px;
+  z-index: 10000;
+  max-width: 90%;
+  max-height: 80%;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.submit:hover
+{
+background-color: rgb(41, 70, 41);
+
+}
+
+#chat
+ {
+  height: 150px;
+  overflow-y: auto;
+  background: #f1f1f1;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.open-button {
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 9999;
+}
+
+input[type="text"] {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  margin-bottom: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+button[type="button"] {
+  background-color: #6c6cad;
+}
+
+.footer
+{
+  position: relative; 
+  bottom: 100;
+  left:0;
+  width: 100%;
+  height: 200px;  
+  z-index: 1;
+  padding: 12px;
+  color:aliceblue;
+  background-color: rgb(37, 11, 74);
+}
+.bottom-left-text
+{  
+   margin: 5px 0;
+   font-size:large;
+}
+       

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Zainab Tariq BSCS25086</title>
+    <link rel = "stylesheet" href = "bscs25086_style.css">
+</head>
+<body>
+    
+
+    <section>
+        <nav class = "navbar">
+            <img src = "BSCS25086_image9.jpg" alt = "logo" class ="icon">
+            <ul>
+                <li><a href = "BSCS25086_Home.html">HOME</a></li>
+                <li><a href = "BSCS25086_Products.html">PRODUCTS</a></li>
+                <li><a href = "BSCS25086_Contact.html">ABOUT US</a></li>
+            </ul>
+        </nav>
+     </section>
+
+     <section class = "contact-box">
+        <h2>Contact Us</h2>
+        <p>Cell: 03324331177</p>
+        <p>Email: chandnichronicles@gmail.com</p>
+        <p>Location: Lahore, Pakistan</p>
+
+        <form onsubmit="return validateForm()">
+        <label for="name">Name:</label> 
+        <input type="text" id="name" placeholder="Enter your name.."> <br>
+
+        <label for="email">Email:</label> 
+        <input type ="text" id = "email" placeholder = "Enter your email.."><br>
+
+        <label for="contact">Contact:</label> 
+        <input type = "text" id = "contact" placeholder = "Enter your number.."><br>
+
+        <label for="location">Location:</label> 
+        <input type = "text" id ="location" placeholder = "Enter your location.."><br>
+    
+        <input type="submit" value="Submit"> 
+        </form>
+     </section>
+
+     <div class="socials">
+        <a href = "https://www.instagram.com/chandnichronicles?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"><img src = "BSCS25086_image7.jpeg" alt ="instagram"></a>
+        <a href = "https://facebook.com" target="_blank"><img src = "BSCS25086_image6.jpeg" alt ="instagram"></a>
+        <a href = "https://www.linkedin.com/in/zainab-tariq-370940383" target="_blank"><img src = "BSCS25086_image8.jpeg" alt ="instagram"></a>
+     </div>
+
+     <div class="chat-popup" id="Form">
+     <form class="form-container">
+     <h1><b>Chat with Us</b></h1>
+     <div id = "chat"></div>
+    <input type = "text" id ="user-input" placeholder = "Type message..">
+    <button onclick="sendMessage()">submit</button>
+    </form>
+</div>
+</div>
+<button class="open-button" onclick="openForm()">Chat</button>
+<script>
+    function openForm()
+    {
+        document.getElementById("Form").style.display="block";
+    }
+    function closeForm()
+    {
+        document.getElementById("Form").style.display="none";
+    }
+ function sendMessage()
+ {
+let input = document.getElementById("user-input").value.toLowerCase();
+let chatLog = document.getElementById("chat");
+
+if (input === "") return;
+
+let userMsg = document.createElement("p");
+userMsg.textContent = "You: " + input;
+chatLog.appendChild(userMsg);
+
+let botResponse = getBotResponse(input);
+let botMsg= document.createElement("p");
+botMsg.textContent = "Bot: " + botResponse;
+chatLog.appendChild(botMsg);
+
+document.getElementById("user-input").value = "";
+
+}
+function getBotResponse(input)
+{
+    if (input.includes("hello") || input.includes("hi")) 
+    {
+        return "Hey! Do you need any help?";
+    }
+    else if  (input.includes("product"))
+    {
+        return "To learn more, visit our products page";
+    }
+    else if (input.includes("socials")||input.includes("contact"))
+    {
+        return "To contact us, visit our about us page!";
+    }
+    else
+    {
+        return "I'm not sure I understand, could you please explain?";
+    }
+}
+document.getElementById("user-input").addEventListener("keypress"), function(event) 
+{
+    if (event.key === "Enter") 
+    {
+        sendMessage();
+    }
+};
+</script>
+
+       <footer>
+            <div class = "footer">
+            <p class = "bottom-left-text">Cell Number:
+            <a href = "0332431177">0393479237</a>
+            </p>
+            <p class = "bottom-left-text">Email: 
+            <a href = "mailto:chandnichronicles@gmail.com">chandnichronicles@gmail.com</a>
+            </p>
+            <p class = "bottom-left-text">Location
+            <a href = "location">Lahore, Pakistan</a>
+            </p>
+            </div>
+        </footer>
+
+     </body>
+     </html>
